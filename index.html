@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <title>Number Guessing Game</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="../styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div id="wrapper">
+        <div class="header">
+          <h1>Guess the Number</h1>
+          <p class="subtitle">Can you figure it out?</p>
+        </div>
+
+        <div class="instructions">
+          <p>
+            Pick a number between <span class="highlight">1</span> and
+            <span class="highlight">100</span>
+          </p>
+          <p>You have <span class="highlight">10 attempts</span></p>
+        </div>
+
+        <form class="form">
+          <div class="input-group">
+            <label for="guessField" id="guess">Enter your guess</label>
+            <input
+              type="text"
+              id="guessField"
+              class="guessField"
+              placeholder="Type a number..."
+            />
+            <input type="submit" id="subt" value="Submit" class="guessSubmit" />
+          </div>
+        </form>
+
+        <div class="resultParas">
+          <div class="result-item">
+            <div class="label">Previous Guesses</div>
+            <div class="value guesses"> </div>
+          </div>
+          <div class="result-item">
+            <div class="label">Attempts Left</div>
+            <div class="value lastResult">10</div>
+          </div>
+          <div class="feedback">
+            <p class="lowOrHi"></p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>

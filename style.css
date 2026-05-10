@@ -1,0 +1,281 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  font-size: 16px;
+}
+
+.container {
+  width: 100%;
+  max-width: 600px;
+}
+
+#wrapper {
+  background: #1a1a1a;
+  border-radius: 20px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+  overflow: hidden;
+  border: 3px solid #1b7c2e;
+}
+
+.header {
+  background: linear-gradient(135deg, #1b7c2e 0%, #145a20 100%);
+  color: white;
+  padding: 40px 30px 30px;
+  text-align: center;
+}
+
+.header h1 {
+  font-size: 42px;
+  margin-bottom: 10px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.subtitle {
+  font-size: 18px;
+  opacity: 0.95;
+  font-weight: 300;
+}
+
+.instructions {
+  background: #252525;
+  padding: 25px 30px;
+  text-align: center;
+  border-bottom: 3px solid #1b7c2e;
+}
+
+.instructions p {
+  margin: 8px 0;
+  color: #7cfc00;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.highlight {
+  color: white;
+  font-weight: 700;
+  font-size: 18px;
+}
+
+.form {
+  padding: 30px;
+  background: #1a1a1a;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+}
+
+#guess {
+  font-size: 18px;
+  color: #7cfc00;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+#guessField {
+  width: 100%;
+  max-width: 280px;
+  padding: 15px 20px;
+  font-size: 24px;
+  text-align: center;
+  border: none;
+  border-radius: 12px;
+  background: #2d2d2d;
+  color: #7cfc00;
+  font-weight: 500;
+  border: 2px solid #1b7c2e;
+}
+
+#guessField:focus {
+  outline: none;
+  background: #3a3a3a;
+  box-shadow: 0 0 0 3px rgba(27, 124, 46, 0.2);
+}
+
+#guessField::placeholder {
+  color: #666;
+}
+
+#subt {
+  width: 100%;
+  max-width: 200px;
+  padding: 14px 40px;
+  background: linear-gradient(135deg, #1b7c2e 0%, #145a20 100%);
+  color: white;
+  border: none;
+  border-radius: 50px;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  box-shadow: 0 4px 15px rgba(27, 124, 46, 0.4);
+}
+
+#subt:hover {
+  box-shadow: 0 6px 25px rgba(27, 124, 46, 0.6);
+}
+
+#subt:active {
+  opacity: 0.9;
+}
+
+#subt:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.resultParas {
+  padding: 30px;
+  background: #1a1a1a;
+}
+
+.result-item {
+  background: #2d2d2d;
+  padding: 20px;
+  margin-bottom: 15px;
+  border-radius: 12px;
+  border-left: 4px solid #1b7c2e;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+}
+
+.result-item:last-of-type {
+  margin-bottom: 0;
+}
+
+.label {
+  font-size: 12px;
+  text-transform: uppercase;
+  color: #888888;
+  font-weight: 600;
+  letter-spacing: 1px;
+  margin-bottom: 8px;
+}
+
+.value {
+  font-size: 20px;
+  color: #00ff00;
+  font-weight: 700;
+  min-height: 30px;
+  display: flex;
+  align-items: center;
+}
+
+.guesses {
+  color: #00ff00;
+  word-break: break-all;
+}
+
+.lastResult {
+  font-size: 32px;
+  color: #00ff00;
+}
+
+.feedback {
+  background: #252525;
+  padding: 20px;
+  border-radius: 12px;
+  min-height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid #1b7c2e;
+}
+
+.feedback p {
+  font-size: 18px;
+  font-weight: 600;
+  color: #7cfc00;
+  text-align: center;
+}
+
+.lowOrHi {
+  margin: 0;
+}
+
+.button {
+  text-align: center;
+}
+
+#newGame {
+  display: inline-block;
+  padding: 14px 40px;
+  background: linear-gradient(135deg, #1b7c2e 0%, #145a20 100%);
+  color: white;
+  border: none;
+  border-radius: 50px;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  box-shadow: 0 4px 15px rgba(27, 124, 46, 0.4);
+  margin-top: 20px;
+}
+
+#newGame:hover {
+  box-shadow: 0 6px 25px rgba(27, 124, 46, 0.6);
+}
+
+#newGame:active {
+  opacity: 0.9;
+}
+
+h2 {
+  margin: 0;
+  font-size: 20px;
+}
+
+@media (max-width: 600px) {
+  .header h1 {
+    font-size: 32px;
+  }
+
+  .subtitle {
+    font-size: 16px;
+  }
+
+  .instructions p {
+    font-size: 14px;
+  }
+
+  #guessField {
+    font-size: 20px;
+    max-width: 100%;
+  }
+
+  #guess {
+    font-size: 16px;
+  }
+
+  .result-item {
+    padding: 15px;
+  }
+
+  .value {
+    font-size: 18px;
+  }
+
+  .lastResult {
+    font-size: 28px;
+  }
+}
